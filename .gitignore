@@ -10,3 +10,4 @@ Executable/
 *.exe
 *.godot
 export_presets.cfg
+*.import
