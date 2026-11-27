@@ -9,3 +9,4 @@ Executable/
 *.tscn
 *.exe
 *.godot
+export_presets.cfg
