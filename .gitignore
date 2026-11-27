@@ -1,0 +1,11 @@
+.godot/
+.export/
+exports/
+*.tmp
+.DS_Store
+Thumbs.db
+scenes/
+Executable/
+*.tscn
+*.exe
+*.godot

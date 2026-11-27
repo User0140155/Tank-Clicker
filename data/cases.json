@@ -1,0 +1,110 @@
+[
+  {
+    "id": "default_german",
+    "name": "Default German Case",
+    "rarity": "Обычный",
+    "price": 3,
+    "description": "Три немецких танка классической серии.",
+    "tank_ids": [
+      "de_kleinpanzer",
+      "de_weser",
+      "de_wolf"
+    ]
+  },
+  {
+    "id": "default_british",
+    "name": "Default British Case",
+    "rarity": "Обычный",
+    "price": 3,
+    "description": "Три британских танка классической серии.",
+    "tank_ids": [
+      "uk_badger",
+      "uk_crown",
+      "uk_warden"
+    ]
+  },
+  {
+    "id": "default_italian",
+    "name": "Default Italian Case",
+    "rarity": "Обычный",
+    "price": 2,
+    "description": "Три итальянских танка классической серии.",
+    "tank_ids": [
+      "it_lupo",
+      "it_centauro",
+      "it_falco"
+    ]
+  },
+  {
+    "id": "rare_ww2",
+    "name": "Rare WW2 Pack",
+    "rarity": "Редкий",
+    "price": 6,
+    "description": "Восемь альтернативных машин Второй мировой: Британия, Германия, Франция и США.",
+    "tank_ids": [
+      "uk_matilda_fox",
+      "de_panther_iii",
+      "de_sturmwolf",
+      "fr_char_mistral",
+      "fr_bastion",
+      "us_sherman_owl",
+      "us_pershing_mk2",
+      "uk_churchill_sentinel"
+    ]
+  },
+  {
+    "id": "rare_ww3",
+    "name": "Rare WW3 Pack",
+    "rarity": "Редкий",
+    "price": 9,
+    "description": "Пять вымышленных проектов 2026 года: Британия, США и Германия.",
+    "tank_ids": [
+      "uk_templar_26",
+      "uk_ajax_26",
+      "us_m1a3_horizon",
+      "us_xm90_forge",
+      "de_leopard_3a"
+    ]
+  },
+  {
+    "id": "mythical_case",
+    "name": "Mythical Case",
+    "rarity": "Мифический",
+    "price": 35,
+    "description": "Пять мифических прототипов 2026 года: Британия, Франция и США.",
+    "tank_ids": [
+      "uk_crown_phoenix",
+      "uk_aegis_xiii",
+      "fr_leclerc_etoile",
+      "fr_bastille_9",
+      "us_m1a4_titan"
+    ]
+  },
+  {
+    "id": "legendary_pack",
+    "name": "Legendary Pack",
+    "rarity": "Легендарный",
+    "price": 466,
+    "description": "Шесть легендарных машин 2026 года: Британия, Франция, США и Германия.",
+    "tank_ids": [
+      "uk_lionheart_omega",
+      "fr_charlemagne_x",
+      "us_m1a5_atlas",
+      "us_abrams_liberty",
+      "de_kaiserwolf",
+      "de_rhinehammer"
+    ]
+  },
+  {
+    "id": "cosmic_pack",
+    "name": "Cosmic Pack",
+    "rarity": "Космический",
+    "price": 2000000,
+    "description": "Три космических танка 2066 года.",
+    "tank_ids": [
+      "cos_eventide_66",
+      "cos_helios_ark",
+      "cos_voidstalker"
+    ]
+  }
+]

@@ -1,0 +1,1114 @@
+{
+  "Талер": {
+    "en": "Taler",
+    "ru": "Талер",
+    "uk": "Талер",
+    "pl": "Taler",
+    "de": "Taler",
+    "fr": "Taler"
+  },
+  "Крона": {
+    "en": "Crown",
+    "ru": "Крона",
+    "uk": "Крона",
+    "pl": "Korona",
+    "de": "Krone",
+    "fr": "Couronne"
+  },
+  "Стерлинг": {
+    "en": "Sterling",
+    "ru": "Стерлинг",
+    "uk": "Стерлінг",
+    "pl": "Sterling",
+    "de": "Pfund",
+    "fr": "Livre sterling"
+  },
+  "Доллар": {
+    "en": "Dollar",
+    "ru": "Доллар",
+    "uk": "Долар",
+    "pl": "Dolar",
+    "de": "Dollar",
+    "fr": "Dollar"
+  },
+  "Орбит": {
+    "en": "Orbit",
+    "ru": "Орбит",
+    "uk": "Орбіт",
+    "pl": "Orbit",
+    "de": "Orbit",
+    "fr": "Orbite"
+  },
+  "Все": {
+    "en": "All",
+    "ru": "Все",
+    "uk": "Усі",
+    "pl": "Wszystkie",
+    "de": "Alle",
+    "fr": "Tout"
+  },
+  "Обычный": {
+    "en": "Common",
+    "ru": "Обычный",
+    "uk": "Звичайний",
+    "pl": "Zwykły",
+    "de": "Gewöhnlich",
+    "fr": "Commun"
+  },
+  "Редкий": {
+    "en": "Rare",
+    "ru": "Редкий",
+    "uk": "Рідкісний",
+    "pl": "Rzadki",
+    "de": "Selten",
+    "fr": "Rare"
+  },
+  "Мифический": {
+    "en": "Mythical",
+    "ru": "Мифический",
+    "uk": "Міфічний",
+    "pl": "Mityczny",
+    "de": "Mythisch",
+    "fr": "Mythique"
+  },
+  "Легендарный": {
+    "en": "Legendary",
+    "ru": "Легендарный",
+    "uk": "Легендарний",
+    "pl": "Legendarny",
+    "de": "Legendär",
+    "fr": "Légendaire"
+  },
+  "Космический": {
+    "en": "Cosmic",
+    "ru": "Космический",
+    "uk": "Космічний",
+    "pl": "Kosmiczny",
+    "de": "Kosmisch",
+    "fr": "Cosmique"
+  },
+  "Кликай • собирай танки • строй свою экономику": {
+    "en": "Click • collect tanks • build your economy",
+    "ru": "Кликай • собирай танки • строй свою экономику",
+    "uk": "Клікай • збирай танки • розвивай свою економіку",
+    "pl": "Klikaj • zbieraj czołgi • rozwijaj swoją gospodarkę",
+    "de": "Klicke • sammle Panzer • baue deine Wirtschaft auf",
+    "fr": "Clique • collectionne des chars • développe ton économie"
+  },
+  "ИГРАТЬ": {
+    "en": "PLAY",
+    "ru": "ИГРАТЬ",
+    "uk": "ГРАТИ",
+    "pl": "GRAJ",
+    "de": "SPIELEN",
+    "fr": "JOUER"
+  },
+  "ВЫХОД": {
+    "en": "EXIT",
+    "ru": "ВЫХОД",
+    "uk": "ВИХІД",
+    "pl": "WYJŚCIE",
+    "de": "BEENDEN",
+    "fr": "QUITTER"
+  },
+  "ВЫБЕРИ РЕЖИМ": {
+    "en": "CHOOSE A MODE",
+    "ru": "ВЫБЕРИ РЕЖИМ",
+    "uk": "ОБЕРИ РЕЖИМ",
+    "pl": "WYBIERZ TRYB",
+    "de": "MODUS WÄHLEN",
+    "fr": "CHOISIR UN MODE"
+  },
+  "Режимы имеют отдельные сохранения.": {
+    "en": "Each mode has a separate save file.",
+    "ru": "Режимы имеют отдельные сохранения.",
+    "uk": "Кожен режим має окреме збереження.",
+    "pl": "Każdy tryb ma osobny zapis.",
+    "de": "Jeder Modus hat einen eigenen Spielstand.",
+    "fr": "Chaque mode possède une sauvegarde distincte."
+  },
+  "ОБЫЧНЫЙ РЕЖИМ  •  РЕКОМЕНДОВАНО": {
+    "en": "NORMAL MODE • RECOMMENDED",
+    "ru": "ОБЫЧНЫЙ РЕЖИМ  •  РЕКОМЕНДОВАНО",
+    "uk": "ЗВИЧАЙНИЙ РЕЖИМ • РЕКОМЕНДОВАНО",
+    "pl": "TRYB NORMALNY • POLECANY",
+    "de": "NORMALER MODUS • EMPFOHLEN",
+    "fr": "MODE NORMAL • RECOMMANDÉ"
+  },
+  "Одна валюта — монетки. Классический Tank Clicker.": {
+    "en": "One currency — coins. Classic Tank Clicker.",
+    "ru": "Одна валюта — монетки. Классический Tank Clicker.",
+    "uk": "Одна валюта — монети. Класичний Tank Clicker.",
+    "pl": "Jedna waluta — monety. Klasyczny Tank Clicker.",
+    "de": "Eine Währung — Münzen. Klassischer Tank Clicker.",
+    "fr": "Une seule monnaie — des pièces. Tank Clicker classique."
+  },
+  "ЭКОНОМИЧЕСКИЙ РЕЖИМ": {
+    "en": "ECONOMY MODE",
+    "ru": "ЭКОНОМИЧЕСКИЙ РЕЖИМ",
+    "uk": "ЕКОНОМІЧНИЙ РЕЖИМ",
+    "pl": "TRYB EKONOMICZNY",
+    "de": "WIRTSCHAFTSMODUS",
+    "fr": "MODE ÉCONOMIQUE"
+  },
+  "Пять валют, плавающие курсы и общий рынок.": {
+    "en": "Five currencies, floating exchange rates and a shared market.",
+    "ru": "Пять валют, плавающие курсы и общий рынок.",
+    "uk": "П'ять валют, плаваючі курси та спільний ринок.",
+    "pl": "Pięć walut, zmienne kursy i wspólny rynek.",
+    "de": "Fünf Währungen, flexible Wechselkurse und ein gemeinsamer Markt.",
+    "fr": "Cinq devises, des taux flottants et un marché commun."
+  },
+  "НАЗАД": {
+    "en": "BACK",
+    "ru": "НАЗАД",
+    "uk": "НАЗАД",
+    "pl": "WRÓĆ",
+    "de": "ZURÜCK",
+    "fr": "RETOUR"
+  },
+  "ОБЫЧНЫЙ РЕЖИМ": {
+    "en": "NORMAL MODE",
+    "ru": "ОБЫЧНЫЙ РЕЖИМ",
+    "uk": "ЗВИЧАЙНИЙ РЕЖИМ",
+    "pl": "TRYB NORMALNY",
+    "de": "NORMALER MODUS",
+    "fr": "MODE NORMAL"
+  },
+  "%s  •  КЛИКАЙ • ОТКРЫВАЙ КЕЙСЫ • СОБИРАЙ ТАНКИ": {
+    "en": "%s • CLICK • OPEN CASES • COLLECT TANKS",
+    "ru": "%s  •  КЛИКАЙ • ОТКРЫВАЙ КЕЙСЫ • СОБИРАЙ ТАНКИ",
+    "uk": "%s • КЛІКАЙ • ВІДКРИВАЙ КЕЙСИ • ЗБИРАЙ ТАНКИ",
+    "pl": "%s • KLIKAJ • OTWIERAJ SKRZYNIE • ZBIERAJ CZOŁGI",
+    "de": "%s • KLICKE • ÖFFNE KISTEN • SAMMLE PANZER",
+    "fr": "%s • CLIQUE • OUVRE DES CAISSES • COLLECTIONNE DES CHARS"
+  },
+  "Баланс: 0": {
+    "en": "Balance: 0",
+    "ru": "Баланс: 0",
+    "uk": "Баланс: 0",
+    "pl": "Saldo: 0",
+    "de": "Kontostand: 0",
+    "fr": "Solde : 0"
+  },
+  "Клики в запасе: 0": {
+    "en": "Clicks stored: 0",
+    "ru": "Клики в запасе: 0",
+    "uk": "Кліки в запасі: 0",
+    "pl": "Zebrane kliknięcia: 0",
+    "de": "Gespeicherte Klicks: 0",
+    "fr": "Clics en réserve : 0"
+  },
+  "Доход танков: 0/сек": {
+    "en": "Tank income: 0/sec",
+    "ru": "Доход танков: 0/сек",
+    "uk": "Дохід танків: 0/с",
+    "pl": "Dochód czołgów: 0/s",
+    "de": "Panzereinkommen: 0/Sek.",
+    "fr": "Revenu des chars : 0/s"
+  },
+  "В МЕНЮ": {
+    "en": "MENU",
+    "ru": "В МЕНЮ",
+    "uk": "У МЕНЮ",
+    "pl": "MENU",
+    "de": "MENÜ",
+    "fr": "MENU"
+  },
+  "Полигон": {
+    "en": "Clicker",
+    "ru": "Полигон",
+    "uk": "Полігон",
+    "pl": "Kliker",
+    "de": "Klickbereich",
+    "fr": "Zone de clic"
+  },
+  "Нажимай на кнопку, копи клики и сам конвертируй их в валюту: 10 кликов = 1 монетный эквивалент.": {
+    "en": "Press the button, collect clicks and convert them into currency yourself: 10 clicks = 1 coin equivalent.",
+    "ru": "Нажимай на кнопку, копи клики и сам конвертируй их в валюту: 10 кликов = 1 монетный эквивалент.",
+    "uk": "Натискай кнопку, накопичуй кліки та самостійно конвертуй їх у валюту: 10 кліків = 1 монетний еквівалент.",
+    "pl": "Klikaj przycisk, zbieraj kliknięcia i samodzielnie wymieniaj je na walutę: 10 kliknięć = 1 ekwiwalent monety.",
+    "de": "Drücke den Knopf, sammle Klicks und tausche sie selbst in Währung um: 10 Klicks = 1 Münzäquivalent.",
+    "fr": "Appuie sur le bouton, accumule des clics et convertis-les toi-même en monnaie : 10 clics = 1 équivalent pièce."
+  },
+  "НАЖАТЬ!": {
+    "en": "CLICK!",
+    "ru": "НАЖАТЬ!",
+    "uk": "НАТИСНИ!",
+    "pl": "KLIKNIJ!",
+    "de": "KLICKEN!",
+    "fr": "CLIQUE !"
+  },
+  "Сила клика: x1": {
+    "en": "Click power: x1",
+    "ru": "Сила клика: x1",
+    "uk": "Сила кліку: x1",
+    "pl": "Siła kliknięcia: x1",
+    "de": "Klickstärke: x1",
+    "fr": "Puissance du clic : x1"
+  },
+  "Защита от слишком частых кликов активна.": {
+    "en": "Rapid-click protection is active.",
+    "ru": "Защита от слишком частых кликов активна.",
+    "uk": "Захист від надто частих кліків активний.",
+    "pl": "Ochrona przed zbyt szybkimi kliknięciami jest aktywna.",
+    "de": "Schutz vor zu schnellen Klicks ist aktiv.",
+    "fr": "La protection contre les clics trop rapides est active."
+  },
+  "КОНВЕРТАЦИЯ КЛИКОВ  •  10 кликов = 1 экв.": {
+    "en": "CLICK CONVERSION • 10 clicks = 1 eq.",
+    "ru": "КОНВЕРТАЦИЯ КЛИКОВ  •  10 кликов = 1 экв.",
+    "uk": "КОНВЕРТАЦІЯ КЛІКІВ • 10 кліків = 1 екв.",
+    "pl": "WYMIANA KLIKNIĘĆ • 10 kliknięć = 1 ekw.",
+    "de": "KLICK-UMTAUSCH • 10 Klicks = 1 Äquivalent",
+    "fr": "CONVERSION DES CLICS • 10 clics = 1 équiv."
+  },
+  "Конвертировать клики": {
+    "en": "Convert clicks",
+    "ru": "Конвертировать клики",
+    "uk": "Конвертувати кліки",
+    "pl": "Wymień kliknięcia",
+    "de": "Klicks umtauschen",
+    "fr": "Convertir les clics"
+  },
+  "Обратный обмен: эквивалент монет в клики": {
+    "en": "Reverse exchange: coin equivalent to clicks",
+    "ru": "Обратный обмен: эквивалент монет в клики",
+    "uk": "Зворотний обмін: монетний еквівалент у кліки",
+    "pl": "Wymiana odwrotna: ekwiwalent monet na kliknięcia",
+    "de": "Rücktausch: Münzäquivalent in Klicks",
+    "fr": "Échange inverse : équivalent pièce contre des clics"
+  },
+  "Сумма экв.": {
+    "en": "Amount (eq.)",
+    "ru": "Сумма экв.",
+    "uk": "Сума екв.",
+    "pl": "Kwota (ekw.)",
+    "de": "Betrag (Äquiv.)",
+    "fr": "Montant (équiv.)"
+  },
+  "Купить клики": {
+    "en": "Buy clicks",
+    "ru": "Купить клики",
+    "uk": "Купити кліки",
+    "pl": "Kup kliknięcia",
+    "de": "Klicks kaufen",
+    "fr": "Acheter des clics"
+  },
+  "Улучшения": {
+    "en": "Upgrades",
+    "ru": "Улучшения",
+    "uk": "Покращення",
+    "pl": "Ulepszenia",
+    "de": "Verbesserungen",
+    "fr": "Améliorations"
+  },
+  "Покупай апгрейды за валюту. В экономическом режиме цены указаны в монетном эквиваленте.": {
+    "en": "Buy upgrades with currency. In Economy Mode, prices are shown in coin equivalents.",
+    "ru": "Покупай апгрейды за валюту. В экономическом режиме цены указаны в монетном эквиваленте.",
+    "uk": "Купуй покращення за валюту. В економічному режимі ціни вказано в монетному еквіваленті.",
+    "pl": "Kupuj ulepszenia za walutę. W trybie ekonomicznym ceny są podane w ekwiwalencie monet.",
+    "de": "Kaufe Verbesserungen mit Währung. Im Wirtschaftsmodus werden Preise in Münzäquivalenten angezeigt.",
+    "fr": "Achète des améliorations avec la monnaie. En mode économique, les prix sont affichés en équivalent pièce."
+  },
+  "Усиление клика": {
+    "en": "Click power",
+    "ru": "Усиление клика",
+    "uk": "Посилення кліку",
+    "pl": "Moc kliknięcia",
+    "de": "Klickverstärkung",
+    "fr": "Puissance du clic"
+  },
+  "Каждый уровень удваивает количество кликов за одно нажатие.": {
+    "en": "Each level doubles the clicks earned per press.",
+    "ru": "Каждый уровень удваивает количество кликов за одно нажатие.",
+    "uk": "Кожен рівень подвоює кількість кліків за одне натискання.",
+    "pl": "Każdy poziom podwaja liczbę kliknięć za jedno naciśnięcie.",
+    "de": "Jede Stufe verdoppelt die Klicks pro Tastendruck.",
+    "fr": "Chaque niveau double le nombre de clics par pression."
+  },
+  "Автокликер": {
+    "en": "Auto-clicker",
+    "ru": "Автокликер",
+    "uk": "Автоклікер",
+    "pl": "Autokliker",
+    "de": "Autoklicker",
+    "fr": "Clic automatique"
+  },
+  "Открывает автоматическое начисление кликов: 1 клик в секунду.": {
+    "en": "Unlocks automatic clicks: 1 click per second.",
+    "ru": "Открывает автоматическое начисление кликов: 1 клик в секунду.",
+    "uk": "Відкриває автоматичне нарахування кліків: 1 клік на секунду.",
+    "pl": "Odblokowuje automatyczne klikanie: 1 klik na sekundę.",
+    "de": "Schaltet automatische Klicks frei: 1 Klick pro Sekunde.",
+    "fr": "Débloque les clics automatiques : 1 clic par seconde."
+  },
+  "Скорость автокликера": {
+    "en": "Auto-clicker speed",
+    "ru": "Скорость автокликера",
+    "uk": "Швидкість автоклікера",
+    "pl": "Szybkość autoklikera",
+    "de": "Autoklicker-Geschwindigkeit",
+    "fr": "Vitesse du clic automatique"
+  },
+  "Каждый уровень добавляет +1 автоматический клик в секунду.": {
+    "en": "Each level adds +1 automatic click per second.",
+    "ru": "Каждый уровень добавляет +1 автоматический клик в секунду.",
+    "uk": "Кожен рівень додає +1 автоматичний клік на секунду.",
+    "pl": "Każdy poziom dodaje +1 automatyczne kliknięcie na sekundę.",
+    "de": "Jede Stufe fügt +1 automatischen Klick pro Sekunde hinzu.",
+    "fr": "Chaque niveau ajoute +1 clic automatique par seconde."
+  },
+  "Скорость ручного клика": {
+    "en": "Manual click speed",
+    "ru": "Скорость ручного клика",
+    "uk": "Швидкість ручного кліку",
+    "pl": "Szybkość ręcznego klikania",
+    "de": "Manuelle Klickgeschwindigkeit",
+    "fr": "Vitesse de clic manuel"
+  },
+  "Повышает допустимый лимит кликов в секунду и защиту от спама.": {
+    "en": "Raises the allowed clicks-per-second limit and spam protection.",
+    "ru": "Повышает допустимый лимит кликов в секунду и защиту от спама.",
+    "uk": "Підвищує дозволений ліміт кліків за секунду та захист від спаму.",
+    "pl": "Zwiększa limit kliknięć na sekundę i ochronę przed spamem.",
+    "de": "Erhöht das erlaubte Klicklimit pro Sekunde und den Spamschutz.",
+    "fr": "Augmente la limite de clics par seconde et la protection anti-spam."
+  },
+  "Ускоритель производства": {
+    "en": "Production boost",
+    "ru": "Ускоритель производства",
+    "uk": "Прискорювач виробництва",
+    "pl": "Wzmocnienie produkcji",
+    "de": "Produktionsboost",
+    "fr": "Accélérateur de production"
+  },
+  "Увеличивает доход всех танков на +50% за уровень.": {
+    "en": "Increases income from all tanks by +50% per level.",
+    "ru": "Увеличивает доход всех танков на +50% за уровень.",
+    "uk": "Збільшує дохід усіх танків на +50% за рівень.",
+    "pl": "Zwiększa dochód wszystkich czołgów o +50% na poziom.",
+    "de": "Erhöht das Einkommen aller Panzer um +50 % pro Stufe.",
+    "fr": "Augmente le revenu de tous les chars de +50 % par niveau."
+  },
+  "Купить": {
+    "en": "Buy",
+    "ru": "Купить",
+    "uk": "Купити",
+    "pl": "Kup",
+    "de": "Kaufen",
+    "fr": "Acheter"
+  },
+  "Магазин": {
+    "en": "Shop",
+    "ru": "Магазин",
+    "uk": "Магазин",
+    "pl": "Sklep",
+    "de": "Shop",
+    "fr": "Boutique"
+  },
+  "КЕЙСЫ": {
+    "en": "CASES",
+    "ru": "КЕЙСЫ",
+    "uk": "КЕЙСИ",
+    "pl": "SKRZYNIE",
+    "de": "KISTEN",
+    "fr": "CAISSES"
+  },
+  "Фильтр редкости:": {
+    "en": "Rarity filter:",
+    "ru": "Фильтр редкости:",
+    "uk": "Фільтр рідкості:",
+    "pl": "Filtr rzadkości:",
+    "de": "Seltenheitsfilter:",
+    "fr": "Filtre de rareté :"
+  },
+  "Открой кейс — получи случайный танк из его набора. Шанс у танков внутри одного кейса одинаковый.": {
+    "en": "Open a case to get a random tank from its pool. Every tank in a case has an equal drop chance.",
+    "ru": "Открой кейс — получи случайный танк из его набора. Шанс у танков внутри одного кейса одинаковый.",
+    "uk": "Відкрий кейс і отримай випадковий танк із його набору. Шанс випадіння кожного танка однаковий.",
+    "pl": "Otwórz skrzynię, aby zdobyć losowy czołg z jej puli. Każdy czołg ma równą szansę.",
+    "de": "Öffne eine Kiste und erhalte einen zufälligen Panzer aus ihrem Pool. Jeder Panzer hat die gleiche Chance.",
+    "fr": "Ouvre une caisse pour obtenir un char aléatoire de son contenu. Tous les chars ont la même probabilité."
+  },
+  "Твои танки": {
+    "en": "Your tanks",
+    "ru": "Твои танки",
+    "uk": "Твої танки",
+    "pl": "Twoje czołgi",
+    "de": "Deine Panzer",
+    "fr": "Tes chars"
+  },
+  "Слишком быстро! Лимит: %d кликов/сек. Улучши скорость клика.": {
+    "en": "Too fast! Limit: %d clicks/sec. Upgrade click speed.",
+    "ru": "Слишком быстро! Лимит: %d кликов/сек. Улучши скорость клика.",
+    "uk": "Надто швидко! Ліміт: %d кліків/с. Покращ швидкість кліку.",
+    "pl": "Za szybko! Limit: %d kliknięć/s. Ulepsz szybkość klikania.",
+    "de": "Zu schnell! Limit: %d Klicks/Sek. Verbessere die Klickgeschwindigkeit.",
+    "fr": "Trop rapide ! Limite : %d clics/s. Améliore la vitesse de clic."
+  },
+  "Клик засчитан. Лимит: %d кликов/сек.": {
+    "en": "Click registered. Limit: %d clicks/sec.",
+    "ru": "Клик засчитан. Лимит: %d кликов/сек.",
+    "uk": "Клік зараховано. Ліміт: %d кліків/с.",
+    "pl": "Klik zaliczony. Limit: %d kliknięć/s.",
+    "de": "Klick registriert. Limit: %d Klicks/Sek.",
+    "fr": "Clic enregistré. Limite : %d clics/s."
+  },
+  "Нужно накопить хотя бы 10 кликов для конвертации.": {
+    "en": "You need at least 10 clicks to convert.",
+    "ru": "Нужно накопить хотя бы 10 кликов для конвертации.",
+    "uk": "Для конвертації потрібно накопичити щонайменше 10 кліків.",
+    "pl": "Potrzebujesz co najmniej 10 kliknięć, aby wymienić.",
+    "de": "Du benötigst mindestens 10 Klicks zum Umtauschen.",
+    "fr": "Il te faut au moins 10 clics pour convertir."
+  },
+  "Введи целое положительное количество монетного эквивалента.": {
+    "en": "Enter a positive whole number of coin equivalents.",
+    "ru": "Введи целое положительное количество монетного эквивалента.",
+    "uk": "Введи додатне ціле число монетного еквівалента.",
+    "pl": "Wpisz dodatnią liczbę całkowitą ekwiwalentów monet.",
+    "de": "Gib eine positive ganze Anzahl an Münzäquivalenten ein.",
+    "fr": "Saisis un nombre entier positif d'équivalents pièces."
+  },
+  "Недостаточно средств. Нужно: %s.": {
+    "en": "Not enough funds. Required: %s.",
+    "ru": "Недостаточно средств. Нужно: %s.",
+    "uk": "Недостатньо коштів. Потрібно: %s.",
+    "pl": "Za mało środków. Wymagane: %s.",
+    "de": "Nicht genügend Guthaben. Benötigt: %s.",
+    "fr": "Fonds insuffisants. Requis : %s."
+  },
+  "Не хватает средств. Нужно: %s.": {
+    "en": "Not enough funds. Required: %s.",
+    "ru": "Не хватает средств. Нужно: %s.",
+    "uk": "Не вистачає коштів. Потрібно: %s.",
+    "pl": "Brakuje środków. Wymagane: %s.",
+    "de": "Nicht genügend Guthaben. Benötigt: %s.",
+    "fr": "Fonds insuffisants. Requis : %s."
+  },
+  "В наборе: ": {
+    "en": "In the pool: ",
+    "ru": "В наборе: ",
+    "uk": "У наборі: ",
+    "pl": "W puli: ",
+    "de": "Im Pool: ",
+    "fr": "Dans la caisse : "
+  },
+  "Открыть · %s": {
+    "en": "Open · %s",
+    "ru": "Открыть · %s",
+    "uk": "Відкрити · %s",
+    "pl": "Otwórz · %s",
+    "de": "Öffnen · %s",
+    "fr": "Ouvrir · %s"
+  },
+  "Откр. ×%d · %s": {
+    "en": "Open ×%d · %s",
+    "ru": "Откр. ×%d · %s",
+    "uk": "Відкр. ×%d · %s",
+    "pl": "Otwórz ×%d · %s",
+    "de": "Öffnen ×%d · %s",
+    "fr": "Ouvrir ×%d · %s"
+  },
+  "Количество кейсов:": {
+    "en": "Cases to open:",
+    "ru": "Количество кейсов:",
+    "uk": "Кількість кейсів:",
+    "pl": "Liczba skrzyń:",
+    "de": "Anzahl der Kisten:",
+    "fr": "Nombre de caisses :"
+  },
+  "Недостаточно средств для этого кейса. Нужно: %s.": {
+    "en": "Not enough funds for this case. Required: %s.",
+    "ru": "Недостаточно средств для этого кейса. Нужно: %s.",
+    "uk": "Недостатньо коштів для цього кейса. Потрібно: %s.",
+    "pl": "Za mało środków na tę skrzynię. Wymagane: %s.",
+    "de": "Nicht genügend Guthaben für diese Kiste. Benötigt: %s.",
+    "fr": "Fonds insuffisants pour cette caisse. Requis : %s."
+  },
+  "В этом кейсе пока нет танков.": {
+    "en": "This case has no tanks yet.",
+    "ru": "В этом кейсе пока нет танков.",
+    "uk": "У цьому кейсі поки немає танків.",
+    "pl": "Ta skrzynia nie zawiera jeszcze czołgów.",
+    "de": "Diese Kiste enthält noch keine Panzer.",
+    "fr": "Cette caisse ne contient pas encore de chars."
+  },
+  "Танков: %d  •  Пассивный доход: %s %s  •  Бонус производства: x%.1f": {
+    "en": "Tanks: %d • Passive income: %s %s • Production bonus: x%.1f",
+    "ru": "Танков: %d  •  Пассивный доход: %s %s  •  Бонус производства: x%.1f",
+    "uk": "Танків: %d • Пасивний дохід: %s %s • Бонус виробництва: x%.1f",
+    "pl": "Czołgi: %d • Dochód pasywny: %s %s • Bonus produkcji: x%.1f",
+    "de": "Panzer: %d • Passives Einkommen: %s %s • Produktionsbonus: x%.1f",
+    "fr": "Chars : %d • Revenu passif : %s %s • Bonus de production : x%.1f"
+  },
+  "%s  ×%d": {
+    "en": "%s ×%d",
+    "ru": "%s  ×%d",
+    "uk": "%s ×%d",
+    "pl": "%s ×%d",
+    "de": "%s ×%d",
+    "fr": "%s ×%d"
+  },
+  "%s • %s • %s": {
+    "en": "%s • %s • %s",
+    "ru": "%s • %s • %s",
+    "uk": "%s • %s • %s",
+    "pl": "%s • %s • %s",
+    "de": "%s • %s • %s",
+    "fr": "%s • %s • %s"
+  },
+  "экв./сек": {
+    "en": "eq./sec",
+    "ru": "экв./сек",
+    "uk": "екв./с",
+    "pl": "ekw./s",
+    "de": "Äquiv./Sek.",
+    "fr": "équiv./s"
+  },
+  "монет/сек": {
+    "en": "coins/sec",
+    "ru": "монет/сек",
+    "uk": "монет/с",
+    "pl": "monet/s",
+    "de": "Münzen/Sek.",
+    "fr": "pièces/s"
+  },
+  "Доход: %s %s за 1 танк  •  Продажа: %s экв.": {
+    "en": "Income: %s %s per tank • Sell value: %s eq.",
+    "ru": "Доход: %s %s за 1 танк  •  Продажа: %s экв.",
+    "uk": "Дохід: %s %s за 1 танк • Продаж: %s екв.",
+    "pl": "Dochód: %s %s za czołg • Wartość sprzedaży: %s ekw.",
+    "de": "Einkommen: %s %s pro Panzer • Verkaufswert: %s Äquiv.",
+    "fr": "Revenu : %s %s par char • Valeur de vente : %s équiv."
+  },
+  "Продать 1 · +%s": {
+    "en": "Sell 1 · +%s",
+    "ru": "Продать 1 · +%s",
+    "uk": "Продати 1 · +%s",
+    "pl": "Sprzedaj 1 · +%s",
+    "de": "1 verkaufen · +%s",
+    "fr": "Vendre 1 · +%s"
+  },
+  "Инвентарь пуст. Открой первый кейс в магазине!": {
+    "en": "Your inventory is empty. Open your first case in the shop!",
+    "ru": "Инвентарь пуст. Открой первый кейс в магазине!",
+    "uk": "Інвентар порожній. Відкрий перший кейс у магазині!",
+    "pl": "Twój ekwipunek jest pusty. Otwórz pierwszą skrzynię w sklepie!",
+    "de": "Dein Inventar ist leer. Öffne deine erste Kiste im Shop!",
+    "fr": "Ton inventaire est vide. Ouvre ta première caisse dans la boutique !"
+  },
+  "Уровень %d/8 • сила следующего клика: x%d": {
+    "en": "Level %d/8 • next click power: x%d",
+    "ru": "Уровень %d/8 • сила следующего клика: x%d",
+    "uk": "Рівень %d/8 • сила наступного кліку: x%d",
+    "pl": "Poziom %d/8 • siła następnego kliknięcia: x%d",
+    "de": "Stufe %d/8 • nächste Klickstärke: x%d",
+    "fr": "Niveau %d/8 • puissance du prochain clic : x%d"
+  },
+  "Купить · %s": {
+    "en": "Buy · %s",
+    "ru": "Купить · %s",
+    "uk": "Купити · %s",
+    "pl": "Kup · %s",
+    "de": "Kaufen · %s",
+    "fr": "Acheter · %s"
+  },
+  "Статус: %s": {
+    "en": "Status: %s",
+    "ru": "Статус: %s",
+    "uk": "Статус: %s",
+    "pl": "Status: %s",
+    "de": "Status: %s",
+    "fr": "Statut : %s"
+  },
+  "включён": {
+    "en": "enabled",
+    "ru": "включён",
+    "uk": "увімкнено",
+    "pl": "włączony",
+    "de": "aktiviert",
+    "fr": "activé"
+  },
+  "закрыт": {
+    "en": "locked",
+    "ru": "закрыт",
+    "uk": "заблоковано",
+    "pl": "zablokowany",
+    "de": "gesperrt",
+    "fr": "verrouillé"
+  },
+  "Куплено": {
+    "en": "Purchased",
+    "ru": "Куплено",
+    "uk": "Придбано",
+    "pl": "Kupiono",
+    "de": "Gekauft",
+    "fr": "Acheté"
+  },
+  "Уровень %d/20 • скорость: %.0f клик/сек": {
+    "en": "Level %d/20 • speed: %.0f clicks/sec",
+    "ru": "Уровень %d/20 • скорость: %.0f клик/сек",
+    "uk": "Рівень %d/20 • швидкість: %.0f кліків/с",
+    "pl": "Poziom %d/20 • szybkość: %.0f kliknięć/s",
+    "de": "Stufe %d/20 • Geschwindigkeit: %.0f Klicks/Sek.",
+    "fr": "Niveau %d/20 • vitesse : %.0f clics/s"
+  },
+  "Уровень %d/12 • текущий лимит: %d кликов/сек": {
+    "en": "Level %d/12 • current limit: %d clicks/sec",
+    "ru": "Уровень %d/12 • текущий лимит: %d кликов/сек",
+    "uk": "Рівень %d/12 • поточний ліміт: %d кліків/с",
+    "pl": "Poziom %d/12 • obecny limit: %d kliknięć/s",
+    "de": "Stufe %d/12 • aktuelles Limit: %d Klicks/Sek.",
+    "fr": "Niveau %d/12 • limite actuelle : %d clics/s"
+  },
+  "Уровень %d/20 • множитель дохода: x%.1f": {
+    "en": "Level %d/20 • income multiplier: x%.1f",
+    "ru": "Уровень %d/20 • множитель дохода: x%.1f",
+    "uk": "Рівень %d/20 • множник доходу: x%.1f",
+    "pl": "Poziom %d/20 • mnożnik dochodu: x%.1f",
+    "de": "Stufe %d/20 • Einkommensmultiplikator: x%.1f",
+    "fr": "Niveau %d/20 • multiplicateur de revenu : x%.1f"
+  },
+  "1 %s = %s экв.": {
+    "en": "1 %s = %s eq.",
+    "ru": "1 %s = %s экв.",
+    "uk": "1 %s = %s екв.",
+    "pl": "1 %s = %s ekw.",
+    "de": "1 %s = %s Äquiv.",
+    "fr": "1 %s = %s équiv."
+  },
+  "КУРСЫ РЫНКА (обновляются каждую секунду): %s\nКОШЕЛЁК: %s": {
+    "en": "MARKET RATES (updated every second): %s\nWALLET: %s",
+    "ru": "КУРСЫ РЫНКА (обновляются каждую секунду): %s\nКОШЕЛЁК: %s",
+    "uk": "КУРСИ РИНКУ (оновлюються щосекунди): %s\nГАМАНЕЦЬ: %s",
+    "pl": "KURSY RYNKU (aktualizowane co sekundę): %s\nPORTFEL: %s",
+    "de": "MARKTKURSE (werden jede Sekunde aktualisiert): %s\nWALLET: %s",
+    "fr": "TAUX DU MARCHÉ (mis à jour chaque seconde) : %s\nPORTEFEUILLE : %s"
+  },
+  "Монеты: %s": {
+    "en": "Coins: %s",
+    "ru": "Монеты: %s",
+    "uk": "Монети: %s",
+    "pl": "Monety: %s",
+    "de": "Münzen: %s",
+    "fr": "Pièces : %s"
+  },
+  "Стоимость кошелька: %s экв.": {
+    "en": "Wallet value: %s eq.",
+    "ru": "Стоимость кошелька: %s экв.",
+    "uk": "Вартість гаманця: %s екв.",
+    "pl": "Wartość portfela: %s ekw.",
+    "de": "Walletwert: %s Äquiv.",
+    "fr": "Valeur du portefeuille : %s équiv."
+  },
+  "Клики в запасе: %d  •  можно конвертировать: %d экв.": {
+    "en": "Clicks stored: %d • available to convert: %d eq.",
+    "ru": "Клики в запасе: %d  •  можно конвертировать: %d экв.",
+    "uk": "Кліки в запасі: %d • доступно для конвертації: %d екв.",
+    "pl": "Zebrane kliknięcia: %d • do wymiany: %d ekw.",
+    "de": "Gespeicherte Klicks: %d • umtauschbar: %d Äquiv.",
+    "fr": "Clics en réserve : %d • convertibles : %d équiv."
+  },
+  "Доход танков: %s %s": {
+    "en": "Tank income: %s %s",
+    "ru": "Доход танков: %s %s",
+    "uk": "Дохід танків: %s %s",
+    "pl": "Dochód czołgów: %s %s",
+    "de": "Panzereinkommen: %s %s",
+    "fr": "Revenu des chars : %s %s"
+  },
+  "Сила клика: x%d  •  автокликер: %s": {
+    "en": "Click power: x%d • auto-clicker: %s",
+    "ru": "Сила клика: x%d  •  автокликер: %s",
+    "uk": "Сила кліку: x%d • автоклікер: %s",
+    "pl": "Siła kliknięcia: x%d • autokliker: %s",
+    "de": "Klickstärke: x%d • Autoklicker: %s",
+    "fr": "Puissance du clic : x%d • clic automatique : %s"
+  },
+  "не куплен": {
+    "en": "not purchased",
+    "ru": "не куплен",
+    "uk": "не придбано",
+    "pl": "nie kupiono",
+    "de": "nicht gekauft",
+    "fr": "non acheté"
+  },
+  "Конвертировать клики · %d экв.": {
+    "en": "Convert clicks · %d eq.",
+    "ru": "Конвертировать клики · %d экв.",
+    "uk": "Конвертувати кліки · %d екв.",
+    "pl": "Wymień kliknięcia · %d ekw.",
+    "de": "Klicks umtauschen · %d Äquiv.",
+    "fr": "Convertir les clics · %d équiv."
+  },
+  "трлн": {
+    "en": "T",
+    "ru": "трлн",
+    "uk": "трлн",
+    "pl": "bln",
+    "de": "Bio.",
+    "fr": "Bn"
+  },
+  "млрд": {
+    "en": "B",
+    "ru": "млрд",
+    "uk": "млрд",
+    "pl": "mld",
+    "de": "Mrd.",
+    "fr": "Md"
+  },
+  "млн": {
+    "en": "M",
+    "ru": "млн",
+    "uk": "млн",
+    "pl": "mln",
+    "de": "Mio.",
+    "fr": "M"
+  },
+  "тыс.": {
+    "en": "K",
+    "ru": "тыс.",
+    "uk": "тис.",
+    "pl": "tys.",
+    "de": "Tsd.",
+    "fr": "k"
+  },
+  "экв.": {
+    "en": "eq.",
+    "ru": "экв.",
+    "uk": "екв.",
+    "pl": "ekw.",
+    "de": "Äquiv.",
+    "fr": "équiv."
+  },
+  "монет": {
+    "en": "coins",
+    "ru": "монет",
+    "uk": "монет",
+    "pl": "monet",
+    "de": "Münzen",
+    "fr": "pièces"
+  },
+  "Настройки": {
+    "en": "Settings",
+    "ru": "Настройки",
+    "uk": "Налаштування",
+    "pl": "Ustawienia",
+    "de": "Einstellungen",
+    "fr": "Paramètres"
+  },
+  "Язык интерфейса": {
+    "en": "Interface language",
+    "ru": "Язык интерфейса",
+    "uk": "Мова інтерфейсу",
+    "pl": "Język interfejsu",
+    "de": "Oberflächensprache",
+    "fr": "Langue de l'interface"
+  },
+  "Выбери язык игры. Изменения применяются сразу.": {
+    "en": "Choose the game language. Changes apply immediately.",
+    "ru": "Выбери язык игры. Изменения применяются сразу.",
+    "uk": "Обери мову гри. Зміни застосовуються одразу.",
+    "pl": "Wybierz język gry. Zmiany są stosowane natychmiast.",
+    "de": "Wähle die Sprache des Spiels. Änderungen werden sofort übernommen.",
+    "fr": "Choisis la langue du jeu. Les modifications sont immédiates."
+  },
+  "Сбросить все данные": {
+    "en": "Reset all data",
+    "ru": "Сбросить все данные",
+    "uk": "Скинути всі дані",
+    "pl": "Zresetuj wszystkie dane",
+    "de": "Alle Daten zurücksetzen",
+    "fr": "Réinitialiser toutes les données"
+  },
+  "Удалятся оба сохранения: все монеты, клики, улучшения и танки из инвентаря. Это действие нельзя отменить.": {
+    "en": "Both save files will be deleted: all coins, clicks, upgrades and tanks in your inventory. This cannot be undone.",
+    "ru": "Удалятся оба сохранения: все монеты, клики, улучшения и танки из инвентаря. Это действие нельзя отменить.",
+    "uk": "Буде видалено обидва збереження: усі монети, кліки, покращення та танки з інвентарю. Цю дію неможливо скасувати.",
+    "pl": "Usunięte zostaną oba zapisy: wszystkie monety, kliknięcia, ulepszenia i czołgi z ekwipunku. Tego działania nie można cofnąć.",
+    "de": "Beide Spielstände werden gelöscht: alle Münzen, Klicks, Verbesserungen und Panzer im Inventar. Dies kann nicht rückgängig gemacht werden.",
+    "fr": "Les deux sauvegardes seront supprimées : toutes les pièces, les clics, les améliorations et les chars de l'inventaire. Cette action est irréversible."
+  },
+  "Вы точно хотите сбросить всё?": {
+    "en": "Are you sure you want to reset everything?",
+    "ru": "Вы точно хотите сбросить всё?",
+    "uk": "Ти справді хочеш скинути все?",
+    "pl": "Czy na pewno chcesz zresetować wszystko?",
+    "de": "Möchtest du wirklich alles zurücksetzen?",
+    "fr": "Veux-tu vraiment tout réinitialiser ?"
+  },
+  "Нажмите Да чтобы продолжить.": {
+    "en": "Press Yes to continue.",
+    "ru": "Нажмите Да чтобы продолжить.",
+    "uk": "Натисни «Так», щоб продовжити.",
+    "pl": "Naciśnij Tak, aby kontynuować.",
+    "de": "Drücke Ja, um fortzufahren.",
+    "fr": "Appuie sur Oui pour continuer."
+  },
+  "Еще раз.": {
+    "en": "One more time.",
+    "ru": "Еще раз.",
+    "uk": "Ще раз.",
+    "pl": "Jeszcze raz.",
+    "de": "Noch einmal.",
+    "fr": "Encore une fois."
+  },
+  "ДА": {
+    "en": "YES",
+    "ru": "ДА",
+    "uk": "ТАК",
+    "pl": "TAK",
+    "de": "JA",
+    "fr": "OUI"
+  },
+  "НЕТ": {
+    "en": "NO",
+    "ru": "НЕТ",
+    "uk": "НІ",
+    "pl": "NIE",
+    "de": "NEIN",
+    "fr": "NON"
+  },
+  "Подтверждение сброса %d/3": {
+    "en": "Reset confirmation %d/3",
+    "ru": "Подтверждение сброса %d/3",
+    "uk": "Підтвердження скидання %d/3",
+    "pl": "Potwierdzenie resetu %d/3",
+    "de": "Zurücksetzen bestätigen %d/3",
+    "fr": "Confirmation de réinitialisation %d/3"
+  },
+  "Все данные сброшены.": {
+    "en": "All data has been reset.",
+    "ru": "Все данные сброшены.",
+    "uk": "Усі дані скинуто.",
+    "pl": "Wszystkie dane zostały zresetowane.",
+    "de": "Alle Daten wurden zurückgesetzt.",
+    "fr": "Toutes les données ont été réinitialisées."
+  },
+  "Открыто кейсов: %d\nПолученные танки:\n%s\n\nВсе танки добавлены в инвентарь.": {
+    "en": "Cases opened: %d\nTanks received:\n%s\n\nAll tanks have been added to your inventory.",
+    "ru": "Открыто кейсов: %d\nПолученные танки:\n%s\n\nВсе танки добавлены в инвентарь.",
+    "uk": "Відкрито кейсів: %d\nОтримані танки:\n%s\n\nУсі танки додано до інвентарю.",
+    "pl": "Otwarte skrzynie: %d\nZdobyte czołgi:\n%s\n\nWszystkie czołgi dodano do ekwipunku.",
+    "de": "Geöffnete Kisten: %d\nErhaltene Panzer:\n%s\n\nAlle Panzer wurden dem Inventar hinzugefügt.",
+    "fr": "Caisses ouvertes : %d\nChars obtenus :\n%s\n\nTous les chars ont été ajoutés à l'inventaire."
+  },
+  " x%d": {
+    "en": " x%d",
+    "ru": " x%d",
+    "uk": " x%d",
+    "pl": " x%d",
+    "de": " x%d",
+    "fr": " x%d"
+  },
+  "Показаны только первые 1000 кейсов за одну покупку.": {
+    "en": "You can open up to 1,000 cases in one purchase.",
+    "ru": "Показаны только первые 1000 кейсов за одну покупку.",
+    "uk": "За одну покупку можна відкрити до 1 000 кейсів.",
+    "pl": "W jednym zakupie można otworzyć maksymalnie 1000 skrzyń.",
+    "de": "Pro Kauf können bis zu 1.000 Kisten geöffnet werden.",
+    "fr": "Tu peux ouvrir jusqu'à 1 000 caisses par achat."
+  },
+  "Settings": {
+    "en": "Settings",
+    "ru": "Настройки",
+    "uk": "Налаштування",
+    "pl": "Ustawienia",
+    "de": "Einstellungen",
+    "fr": "Paramètres"
+  },
+  "Yes": {
+    "en": "Yes",
+    "ru": "Да",
+    "uk": "Так",
+    "pl": "Tak",
+    "de": "Ja",
+    "fr": "Oui"
+  },
+  "No": {
+    "en": "No",
+    "ru": "Нет",
+    "uk": "Ні",
+    "pl": "Nie",
+    "de": "Nein",
+    "fr": "Non"
+  },
+  "Reset": {
+    "en": "Reset",
+    "ru": "Сброс",
+    "uk": "Скинути",
+    "pl": "Resetuj",
+    "de": "Zurücksetzen",
+    "fr": "Réinitialiser"
+  },
+  "Cases to open: x1": {
+    "en": "Cases to open: x1",
+    "ru": "Количество кейсов: x1",
+    "uk": "Кількість кейсів: x1",
+    "pl": "Liczba skrzyń: x1",
+    "de": "Anzahl der Kisten: x1",
+    "fr": "Nombre de caisses : x1"
+  },
+  "Kleinpanzer K-1": {
+    "en": "Kleinpanzer K-1",
+    "ru": "Kleinpanzer K-1",
+    "uk": "Kleinpanzer K-1",
+    "pl": "Kleinpanzer K-1",
+    "de": "Kleinpanzer K-1",
+    "fr": "Kleinpanzer K-1"
+  },
+  "Британия": {
+    "en": "Britain",
+    "ru": "Британия",
+    "uk": "Британія",
+    "pl": "Wielka Brytania",
+    "de": "Großbritannien",
+    "fr": "Grande-Bretagne"
+  },
+  "Германия": {
+    "en": "Germany",
+    "ru": "Германия",
+    "uk": "Німеччина",
+    "pl": "Niemcy",
+    "de": "Deutschland",
+    "fr": "Allemagne"
+  },
+  "США": {
+    "en": "USA",
+    "ru": "США",
+    "uk": "США",
+    "pl": "USA",
+    "de": "USA",
+    "fr": "États-Unis"
+  },
+  "Франция": {
+    "en": "France",
+    "ru": "Франция",
+    "uk": "Франція",
+    "pl": "Francja",
+    "de": "Frankreich",
+    "fr": "France"
+  },
+  "Италия": {
+    "en": "Italy",
+    "ru": "Италия",
+    "uk": "Італія",
+    "pl": "Włochy",
+    "de": "Italien",
+    "fr": "Italie"
+  },
+  "Орбитальный флот": {
+    "en": "Orbital Fleet",
+    "ru": "Орбитальный флот",
+    "uk": "Орбітальний флот",
+    "pl": "Flota Orbitalna",
+    "de": "Orbitale Flotte",
+    "fr": "Flotte orbitale"
+  },
+  "Солнечная коалиция": {
+    "en": "Solar Coalition",
+    "ru": "Солнечная коалиция",
+    "uk": "Сонячна коаліція",
+    "pl": "Koalicja Słoneczna",
+    "de": "Solarkoalition",
+    "fr": "Coalition solaire"
+  },
+  "Колонии Пустоты": {
+    "en": "Void Colonies",
+    "ru": "Колонии Пустоты",
+    "uk": "Колонії Порожнечі",
+    "pl": "Kolonie Pustki",
+    "de": "Leerenkolonien",
+    "fr": "Colonies du Vide"
+  },
+  "Три немецких танка классической серии.": {
+    "en": "Three classic German tanks.",
+    "ru": "Три немецких танка классической серии.",
+    "uk": "Три німецькі танки класичної серії.",
+    "pl": "Trzy klasyczne niemieckie czołgi.",
+    "de": "Drei klassische deutsche Panzer.",
+    "fr": "Trois chars allemands classiques."
+  },
+  "Три британских танка классической серии.": {
+    "en": "Three classic British tanks.",
+    "ru": "Три британских танка классической серии.",
+    "uk": "Три британські танки класичної серії.",
+    "pl": "Trzy klasyczne brytyjskie czołgi.",
+    "de": "Drei klassische britische Panzer.",
+    "fr": "Trois chars britanniques classiques."
+  },
+  "Три итальянских танка классической серии.": {
+    "en": "Three classic Italian tanks.",
+    "ru": "Три итальянских танка классической серии.",
+    "uk": "Три італійські танки класичної серії.",
+    "pl": "Trzy klasyczne włoskie czołgi.",
+    "de": "Drei klassische italienische Panzer.",
+    "fr": "Trois chars italiens classiques."
+  },
+  "Восемь альтернативных машин Второй мировой: Британия, Германия, Франция и США.": {
+    "en": "Eight alternative WWII vehicles from Britain, Germany, France and the USA.",
+    "ru": "Восемь альтернативных машин Второй мировой: Британия, Германия, Франция и США.",
+    "uk": "Вісім альтернативних машин Другої світової: Британія, Німеччина, Франція та США.",
+    "pl": "Osiem alternatywnych pojazdów z II wojny światowej: Wielka Brytania, Niemcy, Francja i USA.",
+    "de": "Acht alternative Fahrzeuge des Zweiten Weltkriegs aus Großbritannien, Deutschland, Frankreich und den USA.",
+    "fr": "Huit véhicules alternatifs de la Seconde Guerre mondiale : Grande-Bretagne, Allemagne, France et États-Unis."
+  },
+  "Пять вымышленных проектов 2026 года: Британия, США и Германия.": {
+    "en": "Five fictional 2026 projects from Britain, the USA and Germany.",
+    "ru": "Пять вымышленных проектов 2026 года: Британия, США и Германия.",
+    "uk": "П'ять вигаданих проєктів 2026 року: Британія, США та Німеччина.",
+    "pl": "Pięć fikcyjnych projektów z 2026 roku: Wielka Brytania, USA i Niemcy.",
+    "de": "Fünf fiktive Projekte aus dem Jahr 2026 aus Großbritannien, den USA und Deutschland.",
+    "fr": "Cinq projets fictifs de 2026 : Grande-Bretagne, États-Unis et Allemagne."
+  },
+  "Пять мифических прототипов 2026 года: Британия, Франция и США.": {
+    "en": "Five mythical 2026 prototypes from Britain, France and the USA.",
+    "ru": "Пять мифических прототипов 2026 года: Британия, Франция и США.",
+    "uk": "П'ять міфічних прототипів 2026 року: Британія, Франція та США.",
+    "pl": "Pięć mitycznych prototypów z 2026 roku: Wielka Brytania, Francja i USA.",
+    "de": "Fünf mythische Prototypen aus dem Jahr 2026 aus Großbritannien, Frankreich und den USA.",
+    "fr": "Cinq prototypes mythiques de 2026 : Grande-Bretagne, France et États-Unis."
+  },
+  "Шесть легендарных машин 2026 года: Британия, Франция, США и Германия.": {
+    "en": "Six legendary 2026 vehicles from Britain, France, the USA and Germany.",
+    "ru": "Шесть легендарных машин 2026 года: Британия, Франция, США и Германия.",
+    "uk": "Шість легендарних машин 2026 року: Британія, Франція, США та Німеччина.",
+    "pl": "Sześć legendarnych pojazdów z 2026 roku: Wielka Brytania, Francja, USA i Niemcy.",
+    "de": "Sechs legendäre Fahrzeuge aus dem Jahr 2026 aus Großbritannien, Frankreich, den USA und Deutschland.",
+    "fr": "Six véhicules légendaires de 2026 : Grande-Bretagne, France, États-Unis et Allemagne."
+  },
+  "Три космических танка 2066 года.": {
+    "en": "Three space tanks from 2066.",
+    "ru": "Три космических танка 2066 года.",
+    "uk": "Три космічні танки 2066 року.",
+    "pl": "Trzy kosmiczne czołgi z 2066 roku.",
+    "de": "Drei Weltraumpanzer aus dem Jahr 2066.",
+    "fr": "Trois chars spatiaux de 2066."
+  },
+  "Инвентарь": {
+    "en": "Inventory",
+    "ru": "Инвентарь",
+    "uk": "Інвентар",
+    "pl": "Ekwipunek",
+    "de": "Inventar",
+    "fr": "Inventaire"
+  },
+  "Rarity: %s": {
+    "en": "Rarity: %s",
+    "ru": "Редкость: %s",
+    "uk": "Рідкість: %s",
+    "pl": "Rzadkość: %s",
+    "de": "Seltenheit: %s",
+    "fr": "Rareté : %s"
+  },
+  "клик/сек": {
+    "en": "clicks/sec",
+    "ru": "клик/сек",
+    "uk": "кліків/с",
+    "pl": "kliknięć/s",
+    "de": "Klicks/Sek.",
+    "fr": "clics/s"
+  }
+}
